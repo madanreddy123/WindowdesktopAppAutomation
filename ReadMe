@@ -1,0 +1,3 @@
+run the appium server
+and install the driver windows under the appium using npm command
+before starting the execution from intellij the appium server should be running
