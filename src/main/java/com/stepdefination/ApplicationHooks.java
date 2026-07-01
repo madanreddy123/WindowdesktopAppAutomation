@@ -2,7 +2,6 @@ package com.stepdefination;
 
 import com.base.ConfigReader;
 import com.base.DriverManager;
-import com.microsoft.playwright.Page;
 import io.cucumber.java.After;
 import io.cucumber.java.Scenario;
 import io.qameta.allure.Allure;

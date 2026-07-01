@@ -29,16 +29,8 @@
             <artifactId>selenium-java</artifactId>
             <version>4.19.1</version>
         </dependency>
-<!--        <dependency>-->
-<!--            <groupId>org.seleniumhq.selenium</groupId>-->
-<!--            <artifactId>selenium-manager</artifactId>-->
-<!--            <version>4.19.1</version>-->
-<!--        </dependency>-->
-        <dependency>
-            <groupId>com.microsoft.playwright</groupId>
-            <artifactId>playwright</artifactId>
-            <version>1.44.0</version>
-        </dependency>
+
+
         <dependency>
             <groupId>io.appium</groupId>
             <artifactId>java-client</artifactId>
@@ -72,11 +64,7 @@
             <artifactId>cucumber-core</artifactId>
             <version>6.10.4</version>
         </dependency>
-<!--        <dependency>-->
-<!--            <groupId>io.github.bonigarcia</groupId>-->
-<!--            <artifactId>webdrivermanager</artifactId>-->
-<!--            <version>5.0.2</version>-->
-<!--        </dependency>-->
+
         <dependency>
             <groupId>io.cucumber</groupId>
             <artifactId>cucumber-picocontainer</artifactId>
@@ -110,10 +98,9 @@
                 <artifactId>maven-surefire-plugin</artifactId>
             <configuration>
 
-<!--                <argLine>-Xmx2g -XX:+UseG1GC -XX:MaxGCPauseMillis=200 -XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=/menu/</argLine>-->
 
                 <suiteXmlFiles>
-                    <file>smoke.xml</file>
+                    <file>testng.xml</file>
                 </suiteXmlFiles>
                 </configuration>
             </plugin>
